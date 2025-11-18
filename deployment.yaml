@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: handika-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: handika-app
+  template:
+    metadata:
+      labels:
+        app: handika-app
+    spec:
+      containers:
+        - name: handika-container
+          image: handika-k8s   # ini image buatan Minikube
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 3000

@@ -1,0 +1,21 @@
+{
+  "name": "handika-k8s-deployment",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for Kubernetes Deployment by Handika",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "kubernetes",
+    "devops",
+    "handika"
+  ],
+  "author": "Handika Pratama Nainggolan",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
